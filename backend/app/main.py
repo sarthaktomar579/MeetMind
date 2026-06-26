@@ -8,6 +8,8 @@ from app.core.config import settings
 from app.core.database import init_db
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     init_db()
